@@ -9,6 +9,8 @@
 
 **🌐 他言語版:** [한국어 — 原書](https://github.com/eremes81/game-design-ai-practice) · [English](https://github.com/eremes81/game-design-ai-practice-en) · **日本語** · [ไทย](https://github.com/eremes81/game-design-ai-practice-th) · [Bahasa Indonesia](https://github.com/eremes81/game-design-ai-practice-id) · [简体中文](https://github.com/eremes81/game-design-ai-practice-zh-hans) · [繁體中文](https://github.com/eremes81/game-design-ai-practice-zh-hant)
 
+📢 The author's second book, 『직장인을 위한 AI 업무 설계의 기술』 (Hanbit Media, Korean) — the author interview is out (in Korean) → https://www.youtube.com/watch?v=v8ygfpAAVQM
+
 > 🧰 **併用ツール — [ハーネス・スターターキット](https://github.com/eremes81/harness-starter-kit)**
 > 本書 1.3（メモリ・権限・設定）・第21部（自己改善）・第24部（運用）で組み立てる**メモリ・フック・振り返りの構造を、フォルダごと受け取ってすぐ動かせる**最小構成です。
 > 著者の別の本（一般職向け）の付録として作ったものですが、骨組みは同じです。MIT ライセンス。
