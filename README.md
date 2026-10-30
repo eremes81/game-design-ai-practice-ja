@@ -7,6 +7,8 @@
 [![Amazon Kindle (JA)](https://img.shields.io/badge/Amazon%20Kindle-%C2%A51%2C250-FF9900.svg)](https://www.amazon.co.jp/dp/B0GZ33SGMK)
 [![WikiDocs (KR)](https://img.shields.io/badge/WikiDocs-%E7%84%A1%E6%96%99%E3%81%A7%E8%AA%AD%E3%82%80%20(%E9%9F%93%E5%9B%BD%E8%AA%9E)-1f8b4c.svg)](https://wikidocs.net/book/20216)
 
+**📖 ウェブで読む：** [https://eremes81.github.io/game-design-ai-practice-ja/](https://eremes81.github.io/game-design-ai-practice-ja/)
+
 **🌐 他言語版:** [한국어 — 原書](https://github.com/eremes81/game-design-ai-practice) · [English](https://github.com/eremes81/game-design-ai-practice-en) · **日本語** · [ไทย](https://github.com/eremes81/game-design-ai-practice-th) · [Bahasa Indonesia](https://github.com/eremes81/game-design-ai-practice-id) · [简体中文](https://github.com/eremes81/game-design-ai-practice-zh-hans) · [繁體中文](https://github.com/eremes81/game-design-ai-practice-zh-hant)
 
 📢 The author's second book, 『직장인을 위한 AI 업무 설계의 기술』 (Hanbit Media, Korean) — the author interview is out (in Korean) → https://www.youtube.com/watch?v=v8ygfpAAVQM
