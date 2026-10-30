@@ -4,7 +4,7 @@ part: 24
 chapter: 3
 status: v3
 version: v3
-author: 이민수
+author: 이민수, 조지희
 ---
 
 # 24.3 Wikilinkと文書の階層 — リンクと分類、検索の二つの入り口

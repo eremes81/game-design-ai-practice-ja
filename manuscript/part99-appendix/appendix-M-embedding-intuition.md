@@ -1,6 +1,6 @@
 ---
 title: "付録M. 次元ベクトル・埋め込み — ゲームプランナーのための直観"
-author: 이민수
+author: 이민수, 조지희
 status: v3
 ip_check: done
 ---

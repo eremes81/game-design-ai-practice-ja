@@ -3,7 +3,7 @@ title: "付録J. 略語・用語集"
 appendix: J
 status: v3
 written: 2026-06-06
-author: 이민수
+author: 이민수, 조지희
 version: v3
 ---
 

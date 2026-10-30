@@ -3,7 +3,7 @@ title: "付録K. 他のLLM・ハーネスへの移植"
 appendix: K
 status: v3
 written: 2026-06-06
-author: 이민수
+author: 이민수, 조지희
 version: v3
 ip_check: done
 ---

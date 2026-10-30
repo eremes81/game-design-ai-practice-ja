@@ -3,7 +3,7 @@ title: "付録N. 講義用15週進度表・難易度ガイド"
 appendix: N
 status: v3
 written: 2026-06-06
-author: 이민수
+author: 이민수, 조지희
 version: v3
 ---
 

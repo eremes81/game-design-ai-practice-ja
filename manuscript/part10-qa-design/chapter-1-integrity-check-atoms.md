@@ -2,7 +2,7 @@
 title: "10.1 整合性検証atom — 30シートのFKを守るcascade"
 part: 10
 chapter: 1
-author: 이민수
+author: 이민수, 조지희
 status: v3
 version: v3
 ---

@@ -3,7 +3,7 @@ title: "16.2 他職種との連携 — 外部リクエストを3-trackに分類�
 part: 16
 chapter: 2
 version: v3
-author: 이민수
+author: 이민수, 조지희
 ---
 
 # 16.2 他職種との連携 — 外部リクエストを3-trackに分類する
