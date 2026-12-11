@@ -2,6 +2,8 @@
 
 > 作り話の数字はひとつもない — Claude Code・プロンプト・検証・制作メモリの実践記録
 
+🧰 本書で組み立てるメモリ・フック・振り返りの構造をすぐ試すなら → [harness-starter-kit](https://github.com/eremes81/harness-starter-kit)
+
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](LICENSE)
 [![Korean Original](https://img.shields.io/badge/%E5%8E%9F%E6%9B%B8-%E9%9F%93%E5%9B%BD%E8%AA%9E%E7%89%88-blue.svg)](https://github.com/eremes81/game-design-ai-practice)
 [![Amazon Kindle (JA)](https://img.shields.io/badge/Amazon%20Kindle-%C2%A51%2C250-FF9900.svg)](https://www.amazon.co.jp/dp/B0GZ33SGMK)
